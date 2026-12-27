@@ -1,0 +1,20 @@
+location,connected_location
+Municipal Hall,Town Plaza
+Municipal Hall,Public Market
+Public Market,Transport Terminal
+Church,Town Plaza
+Church,Elementary School
+Library,Town Plaza
+Health Center,Public Market
+Health Center,Hospital
+Elementary School,High School
+High School,Library
+High School,Sports Complex
+Community Center,Library
+Community Center,Sports Complex
+Bridge,Transport Terminal
+Bridge,Riverside Park
+Police Station,Transport Terminal
+Hospital,Police Station
+Riverside Park,Sports Complex
+Island Viewpoint,
